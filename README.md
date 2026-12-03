@@ -1,54 +1,137 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=FF7F8C&height=120&section=header"/>
+<div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=FF7F8C&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+My+Name+is+Patrick+da+Silva+Almeida;I'm+21+years+old;I+from+Brasil,+JF;I+study+Software+Engineer+at+Uniacademia;Be+Welcome!+:%29)](https://git.io/typing-svg)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=061B2A&height=160&section=header&text=PATRICK%20STAR&fontSize=44&fontColor=35D6D0&animation=fadeIn&fontAlignY=38&desc=EXPLORING%20THE%20OCEAN%20OF%20TECHNOLOGY&descAlignY=62&descSize=13" width="100%"/>
 
-<div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=PatrickStar-code&show_icons=true&count_private=true&hide_border=true&title_color=FF7F8C&icon_color=FF7F8C&text_color=c9d1d9&bg_color=0d1117" alt="Patrick Star github" /> 
-<img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PatrickStar-code&layout=compact&hide_border=true&title_color=FF7F8C&text_color=FF7F8C&bg_color=0d1117" /></div>
+<img src="https://readme-typing-svg.herokuapp.com?font=Courier+New&weight=700&size=20&duration=3000&pause=1000&color=35D6D0&center=true&vCenter=true&width=650&lines=HELLO%2C+WORLD!+I'M+PATRICK;SOFTWARE+ENGINEERING+STUDENT;DATA+%7C+AUTOMATION+%7C+TECHNOLOGY;WELCOME+TO+MY+PIXEL+OCEAN!" />
 
- <img align="right" alt="PatrickStar" height="150" style="border-radius:50px;" src="https://i.pinimg.com/originals/32/0d/74/320d7408ede9569689f5b6adb253fb37.jpg">
+<br/>
 
-### Skills:
-###  Frontend & Design
-![HTML5](https://img.shields.io/badge/-HTML5-0D1117?style=for-the-badge&logo=html5&labelColor=0D1117)
-![CSS3](https://img.shields.io/badge/-CSS3-0D1117?style=for-the-badge&logo=CSS3&logoColor=1572B6&labelColor=0D1117)
-![JavaScript](https://img.shields.io/badge/-JavaScript-0D1117?style=for-the-badge&logo=javascript&labelColor=0D1117)
-![TypeScript](https://img.shields.io/badge/-Typescript-0D1117?style=for-the-badge&logo=Typescript&labelColor=0D1117)
-![React.js](https://img.shields.io/badge/-React.js-0D1117?style=for-the-badge&logo=React&labelColor=0D1117)
-![Next.js](https://img.shields.io/badge/-Next.js-0D1117?style=for-the-badge&logo=Next.js&labelColor=0D1117)
+<a href="https://github.com/PatrickStar-code">
+<img src="https://img.shields.io/badge/GITHUB-102A43?style=for-the-badge&logo=github&logoColor=35D6D0"/>
+</a>
+<a href="https://www.linkedin.com/in/patricksilvaalmeida/">
+<img src="https://img.shields.io/badge/LINKEDIN-102A43?style=for-the-badge&logo=linkedin&logoColor=35D6D0"/>
+</a>
+<a href="https://patrickstarcode.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-102A43?style=for-the-badge&logo=googlechrome&logoColor=FF7F8C"/>
+</a>
 
-###  Backend & Frameworks
-![Node.js](https://img.shields.io/badge/-Node.js-0D1117?style=for-the-badge&logo=Node.js&labelColor=0D1117)
-![Java](https://img.shields.io/badge/-Java-0D1117?style=for-the-badge&logo=Java&labelColor=0D1117)
-![Spring](https://img.shields.io/badge/-Spring-0D1117?style=for-the-badge&logo=Spring&labelColor=0D1117)
-![Python](https://img.shields.io/badge/-Python-0D1117?style=for-the-badge&logo=python&labelColor=0D1117)
-![C#](https://img.shields.io/badge/-C%23-0D1117?style=for-the-badge&logo=csharp&logoColor=purple&labelColor=0D1117)
-![PHP](https://img.shields.io/badge/-PHP-0D1117?style=for-the-badge&logo=php&labelColor=0D1117)
+<br/><br/>
 
-### Database & Cloud (BaaS)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1&labelColor=0D1117)
-![Supabase](https://img.shields.io/badge/-Supabase-0D1117?style=for-the-badge&logo=supabase&logoColor=3ECF8E&labelColor=0D1117)
-![MySQL](https://img.shields.io/badge/-MySQL-0D1117?style=for-the-badge&logo=mysql&labelColor=0D1117)
+<img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Ocean_pixel_art.gif" width="320" alt="Animated pixel art ocean"/>
 
+<br/>
 
-### Tools:
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-0D1117?style=for-the-badge&logo=visual-studio-code&logoColor=007ACC&labelColor=0D1117)&nbsp;
-![Git](https://img.shields.io/badge/-Git-0D1117?style=for-the-badge&logo=git&labelColor=0D1117)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-0D1117?style=for-the-badge&logo=github&labelColor=0D1117)&nbsp;
-![Windows](https://img.shields.io/badge/-Windows-0D1117?style=for-the-badge&logo=windows&labelColor=0D1117)&nbsp;
-![microsoft-office](https://img.shields.io/badge/-microsoft_office-0D1117?style=for-the-badge&logo=microsoft-office&labelColor=0D1117)&nbsp;
-![intelij](https://img.shields.io/badge/-Intelij-0D1117?style=for-the-badge&logo=Intelij&labelColor=0D1117)&nbsp;
-![Docker](https://img.shields.io/badge/-Docker-0D1117?style=for-the-badge&logo=Docker&labelColor=0D1117)&nbsp; 
+`✦` `🫧` `🐚` `🪸` `⭐` `🐠` `🌊`
 
+</div>
 
+---
 
+## `> ABOUT_ME.exe`
 
+<img align="right" width="130" src="https://i.pinimg.com/originals/32/0d/74/320d7408ede9569689f5b6adb253fb37.jpg" alt="Patrick Star"/>
 
+```yaml
+PLAYER: Patrick da Silva Almeida
+CLASS: Software Engineering Student
+LOCATION: Juiz de Fora - Brazil
 
+INTERESTS:
+  - Data & Business Intelligence
+  - Process Automation
+  - Artificial Intelligence
+  - Technology & Problem Solving
 
+CURRENT_MISSIONS:
+  - Exploring Data Analytics
+  - Building automation solutions
+  - Learning and experimenting
+```
 
+I'm a Software Engineering student interested in using technology to solve real-world problems.
 
+My focus is increasingly directed toward data, automation and business solutions. I enjoy understanding challenges, exploring possibilities and transforming information into something useful.
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=FF7F8C&height=120&section=footer"/>
+<br clear="right"/>
 
-  
+<div align="center">
+
+`~ UNDER THE SEA ~`
+
+</div>
+
+---
+
+## `> TECH_STACK.exe`
+
+### [01] DATA & ANALYTICS
+
+![Python](https://img.shields.io/badge/Python-102A43?style=for-the-badge&logo=python&logoColor=35D6D0)
+![SQL](https://img.shields.io/badge/SQL-102A43?style=for-the-badge&logo=postgresql&logoColor=35D6D0)
+![Power BI](https://img.shields.io/badge/Power_BI-102A43?style=for-the-badge&logo=powerbi&logoColor=F5D58B)
+![Excel](https://img.shields.io/badge/Excel-102A43?style=for-the-badge&logo=microsoftexcel&logoColor=35D6D0)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-102A43?style=for-the-badge&logo=googlesheets&logoColor=35D6D0)
+
+### [02] DEVELOPMENT
+
+![Java](https://img.shields.io/badge/Java-102A43?style=for-the-badge&logo=openjdk&logoColor=FF7F8C)
+![Spring](https://img.shields.io/badge/Spring-102A43?style=for-the-badge&logo=spring&logoColor=35D6D0)
+![JavaScript](https://img.shields.io/badge/JavaScript-102A43?style=for-the-badge&logo=javascript&logoColor=F5D58B)
+![TypeScript](https://img.shields.io/badge/TypeScript-102A43?style=for-the-badge&logo=typescript&logoColor=35D6D0)
+![React](https://img.shields.io/badge/React-102A43?style=for-the-badge&logo=react&logoColor=35D6D0)
+![Next.js](https://img.shields.io/badge/Next.js-102A43?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
+
+### [03] DATABASE & CLOUD
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-102A43?style=for-the-badge&logo=postgresql&logoColor=35D6D0)
+![MySQL](https://img.shields.io/badge/MySQL-102A43?style=for-the-badge&logo=mysql&logoColor=35D6D0)
+![Supabase](https://img.shields.io/badge/Supabase-102A43?style=for-the-badge&logo=supabase&logoColor=35D6D0)
+
+### [04] TOOLS & AUTOMATION
+
+![Git](https://img.shields.io/badge/Git-102A43?style=for-the-badge&logo=git&logoColor=FF7F8C)
+![GitHub](https://img.shields.io/badge/GitHub-102A43?style=for-the-badge&logo=github&logoColor=FFFFFF)
+![Docker](https://img.shields.io/badge/Docker-102A43?style=for-the-badge&logo=docker&logoColor=35D6D0)
+![Apps Script](https://img.shields.io/badge/Apps_Script-102A43?style=for-the-badge&logo=googleappsscript&logoColor=35D6D0)
+![VS Code](https://img.shields.io/badge/VS_Code-102A43?style=for-the-badge&logo=visualstudiocode&logoColor=35D6D0)
+
+---
+
+## `> PLAYER_STATS.exe`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=PatrickStar-code&show_icons=true&hide_border=true&bg_color=0B1722&title_color=35D6D0&icon_color=FF7F8C&text_color=E1EDF5&ring_color=35D6D0" width="49%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PatrickStar-code&layout=compact&hide_border=true&bg_color=0B1722&title_color=35D6D0&text_color=E1EDF5" width="49%"/>
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=PatrickStar-code&hide_border=true&background=0B1722&stroke=173D50&ring=FF7F8C&fire=F5D58B&currStreakLabel=35D6D0&currStreakNum=E1EDF5&sideLabels=9DB9C9&sideNums=E1EDF5&dates=7895A6" width="90%"/>
+
+</div>
+
+---
+
+## `> UNDERWATER_WORLD.exe`
+
+<div align="center">
+
+<img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Ocean_pixel_art.gif" width="240" alt="Pixel ocean animation"/>
+
+<br/><br/>
+
+`🫧` `🐠` `🪸` `🐚` `⭐` `🫧`
+
+**Thanks for exploring my little corner of the internet!**
+
+*Every commit is another adventure beneath the sea.*
+
+<br/>
+
+`[ PRESS START TO CONTINUE ]`
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=061B2A&height=120&section=footer" width="100%"/>
+
+</div>
